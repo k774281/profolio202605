@@ -25,7 +25,7 @@ const projects = [
     tag: 'BRANDING / E-COMMERCE',
     span: 'md:col-span-5',
     aspect: 'aspect-[4/5]',
-    offset: '-mt-12 md:-mt-24',
+    offset: '',
     src: '/art-science.png',
     href: 'https://art-science.shop/',
   },

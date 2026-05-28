@@ -125,7 +125,7 @@ html {
 }
 
 @utility text-secondary-title {
-  font-size: clamp(2rem, 6vw, 8rem);
+  font-size: clamp(2rem, 4vw, 8rem);
   line-height: 1;
   letter-spacing: -0.01em;
   font-weight: 700;
